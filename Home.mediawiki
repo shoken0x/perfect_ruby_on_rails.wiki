@@ -64,7 +64,7 @@ sfmba13:awesome_events2 fujisaki$ rails g scaffold hoge name:string
 
 A. 表の結合したときに指定された左右いずれかの表を優先して表示を行う指定である。
 
-[[http://www.pursue.ne.jp/jouhousyo/SQLDoc/select22.html|SQL講座 LEFT JOIN とRIGHT JOIN（表の外部結合）]]
+[http://www.pursue.ne.jp/jouhousyo/SQLDoc/select22.html SQL講座 LEFT JOIN とRIGHT JOIN（表の外部結合）]
 
 ==Q. inner joinとouter joinの違いは？==
 
@@ -73,7 +73,7 @@ A.
 *内部結合では左右それぞれのテーブルの指定したカラムの値が一致するレコードだけを取得します。
 *外部結合は左右それぞれのテーブルの指定したカラムの値が一致するレコードに加えてどちらかのテーブルにしか存在しないデータについても取得します
 
-[[http://mathemathiko.hatenablog.com/entry/2012/06/08/201735|INNER JOINとOUTER JOIN - 紳士なブログ]]
+[http://mathemathiko.hatenablog.com/entry/2012/06/08/201735 INNER JOINとOUTER JOIN - 紳士なブログ]
 
 ==Q. rake db:createと db:migrateの違いは？==
 
