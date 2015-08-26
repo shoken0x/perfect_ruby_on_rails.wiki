@@ -64,28 +64,28 @@ sfmba13:awesome_events2 fujisaki$ rails g scaffold hoge name:string
 
 A. 表の結合したときに指定された左右いずれかの表を優先して表示を行う指定である。
 
-[SQL講座 LEFT JOIN とRIGHT JOIN（表の外部結合）](http://www.pursue.ne.jp/jouhousyo/SQLDoc/select22.html)
+[[http://www.pursue.ne.jp/jouhousyo/SQLDoc/select22.html SQL講座 LEFT JOIN とRIGHT JOIN（表の外部結合）]]
 
 ==Q. INNER JOINとOUTER JOINの違いは？==
 
 - 内部結合では左右それぞれのテーブルの指定したカラムの値が一致するレコードだけを取得します。
 - 外部結合は左右それぞれのテーブルの指定したカラムの値が一致するレコードに加えてどちらかのテーブルにしか存在しないデータについても取得します
 
-[INNER JOINとOUTER JOIN - 紳士なブログ](http://mathemathiko.hatenablog.com/entry/2012/06/08/201735)
+[[http://mathemathiko.hatenablog.com/entry/2012/06/08/201735 INNER JOINとOUTER JOIN - 紳士なブログ]]
 
 ==Q. rake db:createと db:migrateの違いは？==
 
-- db:create => config/database.ymlからdabtabaseを作成する
-- db:migrate => db/にあるmigrateファイルからデータを作成する
+*db:create => config/database.ymlからdabtabaseを作成する
+*db:migrate => db/にあるmigrateファイルからデータを作成する
 
 ただし、動きを見るとdb:migrateでもdatabaseを作成しているっぽい。
 
-==Q. `./bin/rails` と `rails`の違いは？==
+==Q. <code>./bin/rails</code>と<code>rails</code>の違いは？==
 
-A. `rails`コマンドの探索経路が違う
+A. <code>rails</code>コマンドの探索経路が違う
 
-- `./bin/rails` => カレントディレクトリにあるbinディレクトリ内のrailsを実行する
-- `rails` => $PATHに格納されているディレクトリ内部を順番に探索し、最初に見つかったrailsコマンドを実行する
+*<code>./bin/rails</code> => カレントディレクトリにあるbinディレクトリ内のrailsを実行する
+*<code>rails</code> => $PATHに格納されているディレクトリ内部を順番に探索し、最初に見つかったrailsコマンドを実行する
 
 
 ==Q. $PATHとは？==
