@@ -2,11 +2,11 @@
 
 __TOC__
 
-==Q. rails g resourceとrails g scaffoldの違いは？==
+==Q. <code>rails g resource</code>と<code>rails g scaffold</code>の違いは？==
 
 A. 作成されるファイルの種類が違います。scaffoldの方が多いです。
 
-resource
+<code>rails g resource xxx</code>
 
 <pre>
 sfmba13:awesome_events2 fujisaki$ rails g resource event owner_id:integer name:string place:string start_time:datetime end_time:datetime content:text
@@ -28,7 +28,7 @@ sfmba13:awesome_events2 fujisaki$ rails g resource event owner_id:integer name:s
        route    resources :events
 </pre>
 
-scaffold
+<code>rails g scaffold xxx</code>
 
 <pre>
 sfmba13:awesome_events2 fujisaki$ rails g scaffold hoge name:string
@@ -101,3 +101,7 @@ $PATHの確認方法
 ```
 echo $PATH
 ```
+
+==Q. <code>bundle</code>と<code>bundle install</code>は同じですか？==
+
+A. 同じです。<code>bundle</code>コマンドは引数無しで実行すると<code>bundle install</code>を実行します。
