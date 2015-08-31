@@ -105,3 +105,8 @@ echo $PATH
 ==Q. <code>bundle</code>と<code>bundle install</code>は同じですか？==
 
 A. 同じです。<code>bundle</code>コマンドは引数無しで実行すると<code>bundle install</code>を実行します。
+
+
+==Q. <code>group :development, :test do</code>とは？==
+
+A. bundleにはgroupごとにgemをインストールできる機能があります。例えば本番環境で<code>bundle install --without test development</code>とすると、<code>group :development, :test</code>はインストールされない。本番環境に必要無いgemを入れないでよくなる。
